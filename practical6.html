@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mouse Events Status Bar</title>
+    <style>
+        body {
+            margin: 0;
+            height: 200vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            padding: 20px 350px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        function mouseOver() {
+            window.status = "Mouse is over the button";
+        }
+
+        function mouseOut() {
+            window.status = "Mouse left the button";
+        }
+
+        function mouseDown() {
+            window.status = "Button is being clicked";
+        }
+
+        function mouseUp() {
+            window.status = "Button released";
+        }
+    </script>
+</head>
+<body>
+
+    <button 
+        onmouseover="mouseOver()"
+        onmouseout="mouseOut()"
+        onmousedown="mouseDown()"
+        onmouseup="mouseUp()">
+        Hover Me
+    </button>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Name Form</title>
+    <script>
+        function enterNames() {
+            var firstName = prompt("Enter First Name:", "Ram");
+            var lastName = prompt("Enter Last Name:", "Gour");
+
+            document.getElementById("fname").value = firstName;
+            document.getElementById("lname").value = lastName;
+        }
+    </script>
+</head>
+<body onload="enterNames()">
+
+    <h2>Name Entry Form</h2>
+
+    <form>
+        <label>First Name:</label>
+        <input type="text" id="fname" readonly><br><br>
+
+        <label>Last Name:</label>
+        <input type="text" id="lname" readonly><br><br>
+    </form>
+
+</body>
+</html>
